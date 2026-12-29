@@ -64,7 +64,7 @@ Have an idea or found a bug? Open an issue on the relevant project.
 <div align="center">
 
 <a href="https://discord.com/users/1523807740449915054">
-<img src="https://lanyard.cnrad.dev/api/1523807740449915054" alt="Discord presence">
+<img src="https://lanyard.cnrad.dev/api/1523807740449915054?theme=dark&borderRadius=20px&hideStatus=true&hideSpotify=true&idleMessage=Probably%20on%20Exclusion" alt="Discord activity">
 </a>
 
 </div>
@@ -73,8 +73,7 @@ Have an idea or found a bug? Open an issue on the relevant project.
 
 <div align="center">
 
-<a href="https://spotifystats.com/badge/7cc5ab9a3821cc4818ab359cb2f01eb99b631610/open">
-<img src="https://spotifystats.com/badge/7cc5ab9a3821cc4818ab359cb2f01eb99b631610.svg" alt="Now playing on Spotify">
-</a>
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31su56erpgumosqcxa3pphvnvjcm&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31su56erpgumosqcxa3pphvnvjcm&redirect=true)
 
 </div>
+
