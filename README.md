@@ -4,9 +4,8 @@
 - Always looking to learn new things.
 - Massive fan of cats.
 
-<div align="center">
-  <img src="./assets/gif.webp" width=1800">
-</div>
+[![Now playing on Spotify](/badge/9eef7851ecece11713b235d1d9ab04d55343ad62.svg)](/badge/9eef7851ecece11713b235d1d9ab04d55343ad62/open)
+<sub>via [spotifystats.com](https://spotifystats.com/?ref=badge)</sub>
 
 # Projects i'm working on
 | Project     | Description |
