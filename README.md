@@ -20,7 +20,7 @@ I like taking an idea and turning it into something people can actually play. I'
 | Minecraft | Programming |
 | --------- | ----------- |
 | Plugin development | Java |
-| Server setup and design | Skript scripting |
+| Server setup and design | Skript |
 | Abilities and combat | Python automation |
 | Custom items and weapons | |
 
