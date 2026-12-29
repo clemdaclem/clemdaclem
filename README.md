@@ -4,9 +4,7 @@
 - Always looking to learn new things.
 - Massive fan of cats.
 
-[![Now playing on Spotify](/badge/7cc5ab9a3821cc4818ab359cb2f01eb99b631610.svg)](/badge/7cc5ab9a3821cc4818ab359cb2f01eb99b631610/open)
-<sub>via [spotifystats.com](https://spotifystats.com/?ref=badge)</sub>
-
+[![Now playing on Spotify](https://spotifystats.com/badge/7cc5ab9a3821cc4818ab359cb2f01eb99b631610.svg)](https://spotifystats.com/badge/7cc5ab9a3821cc4818ab359cb2f01eb99b631610/open)
 # Projects i'm working on
 | Project     | Description |
 | ----------- | ----------- |
