@@ -7,3 +7,10 @@
 <div align="center">
   <img src="./assets/gif.webp" width=1800">
 </div>
+
+# Projects i'm working on
+| Project     | Description |
+| ----------- | ----------- |
+| [Exclusion](github.com/clemdaclem/exclusion) | an SCP server in minecraft |
+| [Arcane Islands](github.com/clemdaclem/arcaneislands)   | minecraft magic ability with a grindy style to it    |
+| [Ballistic](github.com/clemdaclem/ballistic) | java guns scripting plugin) 
