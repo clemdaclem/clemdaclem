@@ -21,8 +21,8 @@ I like taking an idea and turning it into something people can actually play. I'
 | --------- | ----------- |
 | Plugin development | Java |
 | Server setup and design | Skript scripting |
-| Abilities and combat | Python tools |
-| Custom items and weapons | Automation |
+| Abilities and combat | Python automation |
+| Custom items and weapons | |
 
 # Currently working on
 
@@ -63,8 +63,8 @@ Have an idea or found a bug? Open an issue on the relevant project.
 
 <div align="center">
 
-<a href="https://discord.com/users/YOUR_ID">
-<img src="https://lanyard.cnrad.dev/api/YOUR_ID" alt="Discord presence">
+<a href="https://discord.com/users/1523807740449915054">
+<img src="https://lanyard.cnrad.dev/api/1523807740449915054" alt="Discord presence">
 </a>
 
 </div>
