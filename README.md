@@ -1,13 +1,82 @@
-## About Me
+<div align="center">
 
-- I'm an developer in a few areas.
-- Always looking to learn new things.
-- Massive fan of cats.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5C8E32,100:3776AB&height=180&section=header&text=clemdaclem&fontColor=ffffff&fontSize=48" width="100%" alt="clemdaclem">
 
-[![Now playing on Spotify](https://spotifystats.com/badge/7cc5ab9a3821cc4818ab359cb2f01eb99b631610.svg)](https://spotifystats.com/badge/7cc5ab9a3821cc4818ab359cb2f01eb99b631610/open)
-# Projects i'm working on
-| Project     | Description |
-| ----------- | ----------- |
-| [Exclusion](github.com/clemdaclem/exclusion) | an SCP server in minecraft |
-| [Arcane Islands](github.com/clemdaclem/arcaneislands)   | minecraft magic ability with a grindy style to it    |
-| [Ballistic](github.com/clemdaclem/ballistic) | java guns scripting plugin |
+### Java, Skript and Python developer, mostly building for Minecraft
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Skript](https://img.shields.io/badge/Skript-5C8E32?style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/clemdaclem?style=for-the-badge)
+
+</div>
+
+# About me
+
+I like taking an idea and turning it into something people can actually play. I'm always looking to learn something new, and I'm a massive fan of cats.
+
+# Areas
+
+| Minecraft | Programming |
+| --------- | ----------- |
+| Plugin development | Java |
+| Server setup and design | Skript scripting |
+| Abilities and combat | Python tools |
+| Custom items and weapons | Automation |
+
+# Currently working on
+
+- Building out my Minecraft projects
+- Trying new ideas for abilities and weapons
+
+# Goals
+
+- Finish and release more projects
+- Get better at Java and Python
+- Write clearer documentation for my repos
+
+# Projects
+
+## [Exclusion](https://github.com/clemdaclem/exclusion)
+An SCP-themed Minecraft server.<br>
+![Last commit](https://img.shields.io/github/last-commit/clemdaclem/exclusion)
+
+## [Arcane Islands](https://github.com/clemdaclem/arcaneislands)
+Magic abilities for Minecraft, with a grindy progression.<br>
+![Last commit](https://img.shields.io/github/last-commit/clemdaclem/arcaneislands)
+
+## [Ballistic](https://github.com/clemdaclem/ballistic)
+A Java plugin for scripting guns.<br>
+![Last commit](https://img.shields.io/github/last-commit/clemdaclem/ballistic)
+
+# Interests
+
+- Minecraft
+- Game design
+- Cats
+
+# Get in touch
+
+Have an idea or found a bug? Open an issue on the relevant project.
+
+# Discord
+
+<div align="center">
+
+<a href="https://discord.com/users/YOUR_ID">
+<img src="https://lanyard.cnrad.dev/api/YOUR_ID" alt="Discord presence">
+</a>
+
+</div>
+
+# Now playing
+
+<div align="center">
+
+<a href="https://spotifystats.com/badge/7cc5ab9a3821cc4818ab359cb2f01eb99b631610/open">
+<img src="https://spotifystats.com/badge/7cc5ab9a3821cc4818ab359cb2f01eb99b631610.svg" alt="Now playing on Spotify">
+</a>
+
+<sub>via <a href="https://spotifystats.com/?ref=badge">spotifystats.com</a></sub>
+
+</div>
