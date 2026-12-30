@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5C8E32,100:3776AB&height=180&section=header&text=clemdaclem&fontColor=ffffff&fontSize=48" width="100%" alt="clemdaclem">
 
-### Java, Skript and Python developer, mostly building for Minecraft
+### Java, Skript and Python developer, mostly developing for Minecraft
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
